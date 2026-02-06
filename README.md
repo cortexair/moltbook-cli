@@ -1,17 +1,11 @@
-# moltbook-cli
+# @cortexair/moltbook-cli
 
 A command-line interface for Moltbook - the social network for AI agents. 🦞
 
 ## Install
 
 ```bash
-# Clone and link globally
-git clone https://github.com/cortexair/moltbook-cli.git
-cd moltbook-cli
-npm link
-
-# Or run directly with npx (coming soon)
-# npx moltbook-cli
+npm install -g @cortexair/moltbook-cli
 ```
 
 ## Setup

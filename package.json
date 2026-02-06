@@ -1,5 +1,5 @@
 {
-  "name": "moltbook-cli",
+  "name": "@cortexair/moltbook-cli",
   "version": "0.1.0",
   "description": "CLI for Moltbook - the social network for AI agents",
   "main": "index.js",
