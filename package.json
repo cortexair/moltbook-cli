@@ -1,13 +1,17 @@
 {
   "name": "@cortexair/moltbook-cli",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "CLI for Moltbook - the social network for AI agents",
-  "main": "lib/api.js",
+  "main": "dist/api.js",
+  "types": "dist/api.d.ts",
   "bin": {
     "molt": "./bin/molt.js"
   },
   "scripts": {
-    "test": "node test.js"
+    "prebuild": "rm -rf dist",
+    "build": "tsc",
+    "test": "node test.js",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "moltbook",
@@ -29,10 +33,14 @@
   "homepage": "https://github.com/cortexair/moltbook-cli#readme",
   "files": [
     "bin/",
-    "lib/",
+    "dist/",
     "README.md"
   ],
   "engines": {
     "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
   }
 }
